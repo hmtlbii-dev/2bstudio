@@ -1,0 +1,9 @@
+# Only the website itself is published. Original videos and tools stay on this computer.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/assets/
+!/media/
+*.tmp
+*.tmp.mp4

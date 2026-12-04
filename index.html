@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2bstudio | AI Creative Studio</title>
+  <meta name="description" content="2bstudio is an AI-native creative studio. Films, animation, product CGI, digital presenters, games and websites. From imagination to reality.">
+  <meta name="theme-color" content="#050505">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="2bstudio | AI Creative Studio">
+  <meta property="og:description" content="Films, animation, product CGI, digital presenters, games and websites. From imagination to reality.">
+  <meta property="og:image" content="https://hmtlbii-dev.github.io/2bstudio/assets/brand/og.jpg">
+  <meta property="og:url" content="https://hmtlbii-dev.github.io/2bstudio/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="assets/brand/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&family=Geist+Mono:wght@400;500&family=Lexend+Exa:wght@200;300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="is-loading">
+
+  <!-- Loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <img class="loader__mark" src="assets/brand/mark.png" alt="" width="640" height="410">
+    <div class="loader__row mono"><span>Loading imagination</span><span id="loaderNum">000</span></div>
+    <div class="loader__bar"><i id="loaderBar"></i></div>
+  </div>
+
+  <a class="skip" href="#work">Skip to work</a>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="2bstudio, back to top">
+      <img src="assets/brand/mark.png" alt="" width="640" height="410">
+      <span>2bstudio</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#capabilities">Capabilities</a>
+      <a href="#work">Work</a>
+      <a href="#process">Process</a>
+    </nav>
+    <a class="btn btn--line" href="#contact"><i class="dot"></i>Start a project</a>
+  </header>
+
+  <main id="top">
+
+    <!-- 00 · Scroll story: a sentence becomes the real thing -->
+    <section class="intro" id="intro" aria-label="Introduction">
+      <div class="intro__stage">
+        <canvas class="intro__dust" id="dust" aria-hidden="true"></canvas>
+        <img class="intro__horizon" id="introHorizon" src="assets/img/horizon.jpg" alt="" aria-hidden="true">
+
+        <p class="hud hud--tl mono" aria-hidden="true">AI creative studio<br>Films / Animation / CGI / Games / Web</p>
+        <p class="hud hud--tr mono" aria-hidden="true"><span id="hudSeed">Seed 2B-000000</span><br><span id="hudState">Awaiting prompt</span></p>
+        <ol class="steps mono" id="steps" aria-hidden="true">
+          <li class="is-on"><b>00</b><span>Imagine</span></li>
+          <li><b>01</b><span>Prompt</span></li>
+          <li><b>02</b><span>Generate</span></li>
+          <li><b>03</b><span>Reality</span></li>
+        </ol>
+        <p class="hud hud--br mono scrollhint" id="scrollHint" aria-hidden="true">Scroll to generate <i></i></p>
+
+        <div class="intro__title" id="introTitle">
+          <p class="mono eyebrow"><i class="dot"></i>2bstudio &nbsp;/&nbsp; From imagination to reality</p>
+          <h1>Every project starts <br>as a <em>sentence.</em></h1>
+          <p class="intro__lede">Scroll to write one, and watch it become real.</p>
+        </div>
+
+        <div class="prompt" id="prompt" aria-hidden="true">
+          <span class="prompt__label mono">Prompt</span>
+          <p class="prompt__text"><span id="promptText"></span><i class="prompt__cursor"></i></p>
+          <span class="prompt__key mono" id="promptKey">Enter ↵</span>
+        </div>
+
+        <div class="gen" id="gen" aria-hidden="true">
+          <div class="gen__hud mono">
+            <span id="genStatus">Denoising</span>
+            <span class="gen__pct" id="genPct">0%</span>
+            <div class="gen__bar"><i id="genBar"></i></div>
+            <span class="gen__meta">Model &nbsp;video-gen<br>Ratio &nbsp;9:16<br>Length &nbsp;0:56</span>
+          </div>
+          <div class="gen__frame" id="genFrame">
+            <canvas id="genCanvas" width="360" height="640"></canvas>
+            <video id="genVideo" muted loop playsinline preload="none"></video>
+            <i class="tick t1"></i><i class="tick t2"></i><i class="tick t3"></i><i class="tick t4"></i>
+          </div>
+          <div class="gen__caption" id="genCaption">
+            <span class="mono">Output / real client work</span>
+            <strong>RIXO <br>“The Factory”</strong>
+            <span class="mono">3D animated brand film <br>100% AI-generated</span>
+          </div>
+        </div>
+
+        <div class="intro__tag" id="introTag" aria-hidden="true">
+          <img src="assets/brand/mark.png" alt="" width="640" height="410">
+          <p>From imagination<br>to <em>reality.</em></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 · Studio -->
+    <section class="manifesto" id="studio">
+      <img class="manifesto__art" id="manifestoArt" src="assets/img/portal.jpg" alt="" loading="lazy">
+      <div class="wrap">
+        <p class="mono eyebrow" data-reveal><i class="dot"></i>(01) &nbsp;The studio</p>
+        <p class="manifesto__text" id="manifestoText">We are an AI-native creative studio. Films, characters, product CGI, digital presenters, games, websites. If you can describe it, we can make it real.</p>
+        <ul class="facts" data-reveal>
+          <li><b id="factWorks">44</b><span class="mono">Selected works</span></li>
+          <li><b id="factCats">07</b><span class="mono">Disciplines</span></li>
+          <li><b>06</b><span class="mono">Brands served</span></li>
+          <li><b>01</b><span class="mono">Sentence to start</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 02 · Capabilities -->
+    <section class="caps" id="capabilities">
+      <div class="wrap">
+        <header class="sec-head" data-reveal>
+          <p class="mono eyebrow"><i class="dot"></i>(02) &nbsp;Capabilities</p>
+          <h2>One studio.<br>Every format.</h2>
+          <p class="sec-head__lede">From a six-second product loop to a playable campaign game: whatever the brief asks for, we produce it with AI. Pick a discipline to jump to the work.</p>
+        </header>
+        <ol class="caps__list" id="capsList"></ol>
+      </div>
+      <div class="caps__float" id="capsFloat" aria-hidden="true"><img alt=""></div>
+    </section>
+
+    <!-- 03 · Work -->
+    <section class="work" id="work">
+      <div class="wrap">
+        <header class="sec-head" data-reveal>
+          <p class="mono eyebrow"><i class="dot"></i>(03) &nbsp;Selected work</p>
+          <h2>Proof,<br>not promises.</h2>
+          <p class="sec-head__lede">Real projects for real brands, produced with generative AI. Hover to preview, click to watch with sound.</p>
+        </header>
+      </div>
+      <div id="workCats"></div>
+    </section>
+
+    <!-- 04 · Process -->
+    <section class="process" id="process">
+      <div class="wrap">
+        <header class="sec-head" data-reveal>
+          <p class="mono eyebrow"><i class="dot"></i>(04) &nbsp;Process</p>
+          <h2>Four steps from<br>idea to delivery.</h2>
+        </header>
+        <ol class="process__list">
+          <li data-reveal><span class="mono">01</span><h3>Brief</h3><p>Share the idea: a sentence, a deck or a reference. We turn it into a clear creative direction.</p></li>
+          <li data-reveal><span class="mono">02</span><h3>Direct</h3><p>Script, look and characters are designed and approved before a single frame is generated.</p></li>
+          <li data-reveal><span class="mono">03</span><h3>Generate</h3><p>Image, video, voice and code models do the heavy lifting. Human craft directs every frame.</p></li>
+          <li data-reveal><span class="mono">04</span><h3>Deliver</h3><p>Edited, graded and formatted for every platform, ready to publish.</p></li>
+        </ol>
+      </div>
+      <div class="marquee" aria-label="Brands we have produced work for">
+        <div class="marquee__track" id="marquee"></div>
+      </div>
+    </section>
+
+    <!-- 05 · Contact -->
+    <section class="contact" id="contact">
+      <img class="contact__horizon" src="assets/img/horizon.jpg" alt="" loading="lazy">
+      <div class="wrap">
+        <p class="mono eyebrow" data-reveal><i class="dot"></i>(05) &nbsp;Contact</p>
+        <h2 data-reveal>Have an idea?<br>Let’s make it <em>real.</em></h2>
+        <div class="contact__row" data-reveal>
+          <a class="contact__mail" href="mailto:hmtlbii@gmail.com">hmtlbii@gmail.com</a>
+          <button class="btn btn--line" id="copyMail" type="button"><i class="dot"></i><span>Copy email</span></button>
+        </div>
+        <p class="contact__note mono" data-reveal>Available worldwide / Remote collaboration</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img class="footer__logo" src="assets/brand/logo-wide.webp" alt="2bstudio. From imagination to reality." width="2000" height="667" loading="lazy">
+    <div class="footer__row mono">
+      <span>© 2026 2bstudio</span>
+      <span>AI creative studio</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Player -->
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+    <button class="lb__close mono" id="lbClose" type="button">Close <span aria-hidden="true">×</span></button>
+    <div class="lb__body">
+      <div class="lb__media" id="lbMedia">
+        <video id="lbVideo" controls playsinline preload="metadata"></video>
+      </div>
+      <aside class="lb__info">
+        <p class="mono lb__count" id="lbCount">01 / 09</p>
+        <p class="mono lb__cat" id="lbCat"></p>
+        <h3 id="lbTitle"></h3>
+        <dl class="lb__meta mono">
+          <div><dt>Client</dt><dd id="lbClient"></dd></div>
+          <div><dt>Format</dt><dd id="lbFormat"></dd></div>
+          <div><dt>Length</dt><dd id="lbLength"></dd></div>
+          <div><dt>Output</dt><dd id="lbRes"></dd></div>
+        </dl>
+        <div class="lb__nav">
+          <button class="btn btn--line" id="lbPrev" type="button">← Prev</button>
+          <button class="btn btn--line" id="lbNext" type="button">Next →</button>
+        </div>
+        <a class="lb__cta mono" href="#contact" id="lbCta">Want something like this? Start a project →</a>
+      </aside>
+    </div>
+  </div>
+
+  <div class="cursor" id="cursor" aria-hidden="true"><span>Play</span></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
